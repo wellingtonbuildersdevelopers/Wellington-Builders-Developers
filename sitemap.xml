@@ -1,57 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
-    <loc>https://www.wellingtonbuilders.in/index.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://www.wellingtonbuildersdevelopers.com/</loc>
     <priority>1.0</priority>
   </url>
+
   <url>
-    <loc>https://www.wellingtonbuilders.in/about.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://www.wellingtonbuildersdevelopers.com/about.html</loc>
     <priority>0.8</priority>
   </url>
+
   <url>
-    <loc>https://www.wellingtonbuilders.in/projects.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://www.wellingtonbuildersdevelopers.com/projects.html</loc>
     <priority>0.9</priority>
   </url>
+
   <url>
-    <loc>https://www.wellingtonbuilders.in/project-details.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://www.wellingtonbuildersdevelopers.com/project-details.html</loc>
     <priority>0.8</priority>
   </url>
+
   <url>
-    <loc>https://www.wellingtonbuilders.in/services.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://www.wellingtonbuildersdevelopers.com/services.html</loc>
     <priority>0.8</priority>
   </url>
+
   <url>
-    <loc>https://www.wellingtonbuilders.in/gallery.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://www.wellingtonbuildersdevelopers.com/gallery.html</loc>
     <priority>0.7</priority>
   </url>
+
   <url>
-    <loc>https://www.wellingtonbuilders.in/testimonials.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://www.wellingtonbuildersdevelopers.com/testimonials.html</loc>
     <priority>0.7</priority>
   </url>
+
   <url>
-    <loc>https://www.wellingtonbuilders.in/faq.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://www.wellingtonbuildersdevelopers.com/faq.html</loc>
     <priority>0.7</priority>
   </url>
+
   <url>
-    <loc>https://www.wellingtonbuilders.in/contact.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://www.wellingtonbuildersdevelopers.com/contact.html</loc>
     <priority>0.9</priority>
   </url>
+
 </urlset>

@@ -814,10 +814,6 @@
     margin-bottom: 2px;
   }
 
-  .home-page .stat-subtext {
-    display: none;
-  }
-
   .home-page .featured-projects-track .project-card {
     flex-basis: 100%;
   }

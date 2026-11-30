@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const revealTargets = document.querySelectorAll(revealSelectors.join(', '));
 
-  if (!reduceMotion && 'IntersectionObserver' in window) {
+  if (!reduceMotion && typeof IntersectionObserver === 'function') {
     const revealObserver = new IntersectionObserver((entries, observer) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {

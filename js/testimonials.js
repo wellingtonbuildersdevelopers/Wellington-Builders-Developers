@@ -1,7 +1,8 @@
 /**
- * Wellington Builders - Testimonials Slider & Review Display
- * Note: Uses clearly marked editable client placeholders as instructed.
+ * Wellington Builders - Supabase Testimonials
  */
+
+import { supabase } from './supabase.js';
 
 const TESTIMONIALS_DATA = [
   {
@@ -42,7 +43,7 @@ const TESTIMONIALS_DATA = [
   }
 ];
 
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', async () => {
   const track = document.getElementById('testimonial-track');
   const dotsContainer = document.getElementById('testimonial-dots');
   const prevBtn = document.getElementById('testimonial-prev');
@@ -50,20 +51,72 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (!track) return;
 
+  // Fetch approved reviews from Supabase
+  let realReviews = [];
+
+  try {
+    const { data, error } = await supabase
+      .from('reviews')
+      .select('name, rating, comment, created_at')
+      .eq('approved', true)
+      .order('created_at', { ascending: false });
+
+    if (error) throw error;
+
+    realReviews = (data || []).map(review => {
+      const date = new Date(review.created_at).toLocaleDateString('en-IN', {
+        month: 'long',
+        year: 'numeric'
+      });
+
+      return {
+        name: review.name,
+        project: 'Verified Customer Review',
+        role: 'Customer',
+        rating: review.rating,
+        avatar: review.name
+          .split(' ')
+          .filter(Boolean)
+          .slice(0, 2)
+          .map(part => part[0].toUpperCase())
+          .join(''),
+        feedback: review.comment,
+        date: date,
+        isReal: true
+      };
+    });
+
+  } catch (error) {
+    console.error('Unable to fetch customer reviews:', error);
+  }
+
+  // Combine existing display content with real approved reviews
+  const allTestimonials = [...realReviews, ...TESTIMONIALS_DATA];
+
   // Render Slides
-  track.innerHTML = TESTIMONIALS_DATA.map((item) => `
+  track.innerHTML = allTestimonials.map(item => `
     <div class="testimonial-slide">
       <i class="fa-solid fa-quote-right quote-icon"></i>
+
       <div class="testimonial-rating">
-        ${Array.from({ length: item.rating }).map(() => '<i class="fa-solid fa-star"></i>').join('')}
+        ${Array.from({ length: item.rating }).map(() =>
+          '<i class="fa-solid fa-star"></i>'
+        ).join('')}
       </div>
+
       <p class="testimonial-text">${item.feedback}</p>
+
       <div class="testimonial-author-box">
         <div class="author-avatar">${item.avatar}</div>
+
         <div class="author-info">
           <h4>${item.name}</h4>
           <span>${item.project} &bull; ${item.role}</span>
-          <div><span class="placeholder-tag">[Verified Client Feedback Placeholder]</span></div>
+          <div>
+            <span class="placeholder-tag">
+              ${item.isReal ? 'Customer Review' : '[Verified Client Feedback Placeholder]'}
+            </span>
+          </div>
         </div>
       </div>
     </div>
@@ -71,38 +124,38 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Render Dots
   if (dotsContainer) {
-    dotsContainer.innerHTML = TESTIMONIALS_DATA.map((_, idx) => `
+    dotsContainer.innerHTML = allTestimonials.map((_, idx) => `
       <div class="slider-dot ${idx === 0 ? 'active' : ''}" data-index="${idx}"></div>
     `).join('');
   }
 
   let currentIndex = 0;
-  const totalSlides = TESTIMONIALS_DATA.length;
+  const totalSlides = allTestimonials.length;
   let autoSlideTimer = null;
 
   const updateSlide = (index) => {
     currentIndex = index;
     track.style.transform = `translateX(-${currentIndex * 100}%)`;
 
-    // Update dots
     const dots = dotsContainer?.querySelectorAll('.slider-dot');
+
     dots?.forEach((dot, idx) => {
       dot.classList.toggle('active', idx === currentIndex);
     });
   };
 
   const nextSlide = () => {
-    const next = (currentIndex + 1) % totalSlides;
-    updateSlide(next);
+    if (totalSlides <= 1) return;
+    updateSlide((currentIndex + 1) % totalSlides);
   };
 
   const prevSlide = () => {
-    const prev = (currentIndex - 1 + totalSlides) % totalSlides;
-    updateSlide(prev);
+    if (totalSlides <= 1) return;
+    updateSlide((currentIndex - 1 + totalSlides) % totalSlides);
   };
 
   nextBtn?.addEventListener('click', () => {
-    nextSlide();
+    prevSlide();
     resetAutoSlide();
   });
 
@@ -119,8 +172,8 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Auto slide
   const startAutoSlide = () => {
+    if (totalSlides <= 1) return;
     autoSlideTimer = setInterval(nextSlide, 6000);
   };
 

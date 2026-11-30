@@ -262,6 +262,15 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .gallery-grid .gallery-item {
+    opacity: 1;
+    transform: none;
+  }
+
+  .home-page #gallery-preview {
+    display: none;
+  }
+
   .home-page .hero-bg-img {
     object-position: 58% center;
   }
