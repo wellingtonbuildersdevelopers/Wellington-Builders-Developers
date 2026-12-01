@@ -36,7 +36,8 @@ const pageSources = {
 };
 
 function getCurrentPage() {
-  const fileName = window.location.pathname.split('/').filter(Boolean).pop() || 'index.html';
+  let fileName = window.location.pathname.split('/').filter(Boolean).pop() || 'index.html';
+  if (!fileName.endsWith('.html')) fileName = `${fileName}.html`;
   return pageSources[fileName] ? fileName : 'index.html';
 }
 
