@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Details | Wellington Builders &amp; Developers Coimbatore</title>
+  <meta name="description" content="View architectural details, floor plans, specifications, and amenities of Wellington Builders &amp; Developers projects in Coimbatore.">
+  <link rel="canonical" href="https://www.wellingtonbuilders.in/project-details.html">
+
+  <link rel="icon" type="image/png" href="assets/images/wellington-builders-logo.png">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Site Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo" aria-label="Wellington Builders &amp; Developers Home">
+        <img src="assets/images/wellington-builders-logo.png" alt="Wellington Builders &amp; Developers" class="brand-image">
+        <span class="brand-name">
+          <span class="brand-name-primary">Wellington</span>
+          <span class="brand-name-secondary">Builders &amp; Developers</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="projects.html" class="nav-link active">Projects</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">
+          <span>Contact Us</span>
+          <i class="fa-solid fa-arrow-right btn-icon"></i>
+        </a>
+        <button class="mobile-toggle" aria-label="Open Mobile Menu" id="mobile-toggle-btn">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="mobile-nav-drawer" id="mobile-drawer">
+    <div class="mobile-drawer-header">
+      <div class="brand-logo">
+        <img src="assets/images/wellington-builders-logo.png" alt="Wellington Builders &amp; Developers" class="brand-image">
+      </div>
+      <button class="mobile-close-btn" id="mobile-close-btn" aria-label="Close Menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link"><span>Home</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+      <li><a href="about.html" class="mobile-nav-link"><span>About Us</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+      <li><a href="projects.html" class="mobile-nav-link active"><span>Projects</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+      <li><a href="services.html" class="mobile-nav-link"><span>Services</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+      <li><a href="gallery.html" class="mobile-nav-link"><span>Gallery</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+      <li><a href="testimonials.html" class="mobile-nav-link"><span>Testimonials</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+      <li><a href="faq.html" class="mobile-nav-link"><span>FAQ</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+    </ul>
+    <div class="mobile-drawer-footer">
+      <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:12px;">1/213 Above railway line, Wellington Bazaar<br>Coonoor, The Nilgiris - 643231</p>
+      <a href="tel:+918056697968" class="btn btn-outline-red btn-sm" style="width:100%;">
+        <i class="fa-solid fa-phone"></i> +91 80566 97968
+      </a>
+    </div>
+  </aside>
+
+  <!-- Dynamic Project Detail Content Container -->
+  <main id="project-detail-content">
+    <!-- Injected dynamically by js/projects.js based on ?id= -->
+  </main>
+
+  <!-- Similar Projects Strip -->
+  <section style="background:var(--bg-tertiary); padding:80px 0; border-top:1px solid var(--border-light);">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:40px; flex-wrap:wrap; gap:20px;">
+        <div>
+          <div class="section-tag"><span class="tag-dot"></span> Complementary Properties</div>
+          <h2>Explore Similar Developments</h2>
+          <p style="color:var(--text-muted); margin-top:8px;">Other exceptional properties by Wellington Builders &amp; Developers in Coimbatore.</p>
+        </div>
+        <a href="projects.html" class="btn btn-outline-red btn-sm">
+          <span>All Projects</span>
+          <i class="fa-solid fa-arrow-right btn-icon"></i>
+        </a>
+      </div>
+
+      <div class="projects-grid" id="similar-projects-grid">
+        <!-- Rendered by js/projects.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <img src="assets/images/wellington-builders-logo.png" alt="Wellington Builders &amp; Developers" class="brand-image">
+          </a>
+          <p>Wellington Builders &amp; Developers is a trusted real estate development and luxury construction brand with a growing presence across Tamil Nadu.</p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/profile.php?id=61596726130001" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/wellingtonbuildersdevelopers/?hl=en" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/siva-kumar-749171452" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.youtube.com/@WellingtonBuildersDevelopers" class="social-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Locations</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>1/213 Above railway line, Wellington Bazaar, Coonoor, The Nilgiris - 643231</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span><a href="tel:+919600385724">+91 96003 85724</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span><a href="mailto:info@wellingtonbuildersdevelopers.com">info@wellingtonbuildersdevelopers.com</a></span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; <span id="current-year">2026</span> Wellington Builders &amp; Developers. All Rights Reserved. Coimbatore, Tamil Nadu.</div>
+        <div class="footer-bottom-links">
+          <a href="faq.html">Privacy</a>
+          <a href="faq.html">Terms</a>
+          <a href="faq.html">RERA</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Actions -->
+  <div class="floating-actions">
+    <a href="https://wa.me/919600385724" class="whatsapp-float-btn" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+    <a href="contact.html#customer-review-section" class="review-float-btn" aria-label="Share a customer review" title="Share a customer review">
+      <img src="assets/images/client-review-floating.png" alt="" aria-hidden="true">
+    </a>
+    <button class="back-to-top-btn"><i class="fa-solid fa-arrow-up"></i></button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
