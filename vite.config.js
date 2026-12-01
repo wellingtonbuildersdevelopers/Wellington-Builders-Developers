@@ -1,23 +1,8 @@
-import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
 
-const projectRoot = fileURLToPath(new URL('.', import.meta.url));
-
+// The site is a single React app (index.html -> src/main.jsx) that renders each
+// page from src/content/*.html based on the URL. Page URLs such as /about.html
+// are rewritten to index.html via public/_redirects, so only one entry is needed.
 export default defineConfig({
-  publicDir: 'public',
-  build: {
-    rollupOptions: {
-      input: {
-        index: `${projectRoot}index.html`,
-        about: `${projectRoot}about.html`,
-        contact: `${projectRoot}contact.html`,
-        faq: `${projectRoot}faq.html`,
-        gallery: `${projectRoot}gallery.html`,
-        projectDetails: `${projectRoot}project-details.html`,
-        projects: `${projectRoot}projects.html`,
-        services: `${projectRoot}services.html`,
-        testimonials: `${projectRoot}testimonials.html`
-      }
-    }
-  }
+  publicDir: 'public'
 });
