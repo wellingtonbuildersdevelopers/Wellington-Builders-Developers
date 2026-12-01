@@ -4,182 +4,182 @@
 
 const GALLERY_ITEMS = [
   {
-    src: 'Galary img/pollachi img.jpg',
+    src: '/Galary img/pollachi img.jpg',
     category: 'architecture',
     categoryName: 'Exterior Work',
     title: 'Pollachi Exterior Design & Roofing Project',
     desc: 'Exterior design and roofing work completed in Pollachi in 2018.'
   },
   {
-    src: 'Galary img/project img1.png',
+    src: '/Galary img/project img1.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 1',
     desc: 'A glimpse into the craftsmanship and quality of Wellington Builders & Developers, Coimbatore.'
   },
   {
-    src: 'Galary img/project img2.png',
+    src: '/Galary img/project img2.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 2',
     desc: 'Quality construction and thoughtful design by Wellington Builders & Developers.'
   },
   {
-    src: 'Galary img/project img3.png',
+    src: '/Galary img/project img3.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 3',
     desc: 'Residential and commercial excellence across Coimbatore and beyond.'
   },
   {
-    src: 'Galary img/project img4.png',
+    src: '/Galary img/project img4.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 4',
     desc: 'Every detail handled with care and responsibility by our experienced team.'
   },
   {
-    src: 'Galary img/project img5.png',
+    src: '/Galary img/project img5.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 5',
     desc: 'Practical engineering and quality workmanship in every project we undertake.'
   },
   {
-    src: 'Galary img/project img6.png',
+    src: '/Galary img/project img6.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 6',
     desc: 'Built with experience, earned through trust — Wellington Builders & Developers.'
   },
   {
-    src: 'Galary img/project img7.png',
+    src: '/Galary img/project img7.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 7',
     desc: 'Spaces designed to stand the test of time, crafted with attention to every detail.'
   },
   {
-    src: 'Galary img/project img8.png',
+    src: '/Galary img/project img8.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 8',
     desc: 'From residential homes to commercial buildings — quality at every stage.'
   },
   {
-    src: 'Galary img/project img9.png',
+    src: '/Galary img/project img9.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 9',
     desc: 'Decades of construction experience reflected in every project we complete.'
   },
   {
-    src: 'Galary img/project img10.png',
+    src: '/Galary img/project img10.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 10',
     desc: 'Interior and exterior works executed with professional care and skill.'
   },
   {
-    src: 'Galary img/project img11.png',
+    src: '/Galary img/project img11.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 11',
     desc: 'Reliable construction services built on a foundation of trust and workmanship.'
   },
   {
-    src: 'Galary img/project img12.png',
+    src: '/Galary img/project img12.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 12',
     desc: 'Site engineering and project execution handled with expertise and responsibility.'
   },
   {
-    src: 'Galary img/project img13.png',
+    src: '/Galary img/project img13.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 13',
     desc: 'Each project a reflection of our commitment to quality and honest work.'
   },
   {
-    src: 'Galary img/project img14.png',
+    src: '/Galary img/project img14.png',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders – Project Gallery 14',
     desc: 'Wellington Builders & Developers — building better spaces across Coimbatore.'
   },
   {
-    src: 'Galary img/project img 15.jpeg',
+    src: '/Galary img/project img 15.jpeg',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders — Project Gallery 15',
     desc: 'Exterior walkway and paving details from Project 15.'
   },
   {
-    src: 'Galary img/project img 16.jpeg',
+    src: '/Galary img/project img 16.jpeg',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders — Project Gallery 16',
     desc: 'Doorway and exterior finish details from Project 16.'
   },
   {
-    src: 'Galary img/project img 18.jpeg',
+    src: '/Galary img/project img 18.jpeg',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders — Project Gallery 18',
     desc: 'Exterior facade, terrace and entrance details from Project 18.'
   },
   {
-    src: 'Galary img/project  img 19.jpeg',
+    src: '/Galary img/project  img 19.jpeg',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders — Project Gallery 19',
     desc: 'Porch and entrance finish details from Project 19.'
   },
   {
-    src: 'Galary img/project img 20.jpeg',
+    src: '/Galary img/project img 20.jpeg',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders — Project Gallery 20',
     desc: 'Exterior facade and entrance design from Project 20.'
   },
   {
-    src: 'Galary img/project img 21.jpeg',
+    src: '/Galary img/project img 21.jpeg',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders — Project Gallery 21',
     desc: 'Exterior elevation and terrace details from Project 21.'
   },
   {
-    src: 'Galary img/project img 22.jpeg',
+    src: '/Galary img/project img 22.jpeg',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders — Project Gallery 22',
     desc: 'Exterior construction and facade work from Project 22.'
   },
   {
-    src: 'Galary img/project img 23.jpeg',
+    src: '/Galary img/project img 23.jpeg',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders — Project Gallery 23',
     desc: 'Exterior architecture and construction details from Project 23.'
   },
   {
-    src: 'Galary img/project img 24.jpeg',
+    src: '/Galary img/project img 24.jpeg',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders — Project Gallery 24',
     desc: 'Residential facade and exterior finish details from Project 24.'
   },
   {
-    src: 'Galary img/project img 25.jpeg',
+    src: '/Galary img/project img 25.jpeg',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders — Project Gallery 25',
     desc: 'Exterior elevation and masonry details from Project 25.'
   },
   {
-    src: 'Galary img/project img 26.jpeg',
+    src: '/Galary img/project img 26.jpeg',
     category: 'architecture',
     categoryName: 'Architecture',
     title: 'Wellington Builders — Project Gallery 26',
